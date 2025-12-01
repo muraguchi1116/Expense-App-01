@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">7109ea1583ad7690cf245878beaad3ce</canvas>
+        <component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component>
+        <component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>3</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 16:06:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3509ea1583ad7690cf245878beaad3e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>par_dashboard_widget_3509ea1583ad7690cf245878beaad3e6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 16:06:13</sys_updated_on>
+        <visualization/>
+        <w>47</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</application>
+        <file_path/>
+        <instance_id>0290648beb415a505a2dfceacad0cdeb</instance_id>
+        <instance_name>xanadu02uraguchi</instance_name>
+        <name>par_dashboard_widget_3509ea1583ad7690cf245878beaad3e6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">7109ea1583ad7690cf245878beaad3ce</canvas><component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component><component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props><h>3</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-30 16:06:13</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3509ea1583ad7690cf245878beaad3e6</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package><sys_policy/><sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope><sys_update_name>par_dashboard_widget_3509ea1583ad7690cf245878beaad3e6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-30 16:06:13</sys_updated_on><visualization/><w>47</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1361995353</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>17ccb01d83ad3690cf245878beaad360</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 16:06:13</sys_created_on>
+        <sys_id>f109ea1583ad7690cf245878beaad3e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ad583c1fa0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 16:06:13</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>b509ea1503ad769017de46083022afe7</update_guid>
+        <update_guid_history>b509ea1503ad769017de46083022afe7:-1361995353</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">f109ea1583ad7690cf245878beaad3f5</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 16:06:13</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>4e914828f05749a29ce17eeeecd45524</sys_id>
+        <sys_metadata>3509ea1583ad7690cf245878beaad3e6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_scope_delete display_value="">081e5487266d4b00a3e25e0b91b39000</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_3509ea1583ad7690cf245878beaad3e6</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_3509ea1583ad7690cf245878beaad3e6">f109ea1583ad7690cf245878beaad3e8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 16:06:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

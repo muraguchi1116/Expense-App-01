@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="catalog_script_client">
+    <catalog_script_client action="DELETE">
+        <active>true</active>
+        <applies_catalog>true</applies_catalog>
+        <applies_extended>false</applies_extended>
+        <applies_req_item>false</applies_req_item>
+        <applies_sc_task>false</applies_sc_task>
+        <applies_target_record>false</applies_target_record>
+        <applies_to>item</applies_to>
+        <cat_item display_value="経費申請アプリ">56318d5583ed3690cf245878beaad3a8</cat_item>
+        <cat_variable/>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Auto Calc Total Expense</name>
+        <order/>
+        <published_ref/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    // 画面ロード時は処理をスキップ
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // ★★★ ターゲットとなる合計金額変数の内部名に置き換えてください ★★★
+    var targetTotalVar = 'u_total_expense'; 
+
+    var totalExpense = 0;
+    
+    try {
+        // newValue にはMRVSのJSON文字列が入っている
+        var mrvsData = JSON.parse(newValue);
+        
+        // JSON配列をループ処理
+        for (var i = 0; i < mrvsData.length; i++) {
+            var row = mrvsData[i];
+            
+            // MRVS変数の内部名 'u_unit_price' の値を取得
+            var priceString = row['u_unit_price'];
+            
+            // 数値に変換し、合計に加算
+            // parseIntではなくparseFloatを使用し、数値として無効な場合は0とする
+            var price = parseFloat(priceString) || 0; 
+            totalExpense += price;
+        }
+
+        // 合計金額変数の更新
+        // g_form.setValue() で合計金額をターゲット変数に設定
+        g_form.setValue(targetTotalVar, totalExpense.toFixed(2)); // 小数点以下2桁に固定して設定
+
+    } catch (e) {
+        // JSONパースエラーまたはその他のエラーが発生した場合
+        console.error("MRVS合計金額計算エラー: " + e.message);
+        // 合計をクリアする (エラー発生時)
+        g_form.setValue(targetTotalVar, 0);
+    }
+}]]></script>
+        <sys_class_name>catalog_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 13:42:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>12b78e5983697690cf245878beaad369</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Auto Calc Total Expense</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>catalog_script_client_12b78e5983697690cf245878beaad369</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 13:42:45</sys_updated_on>
+        <table/>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <va_supported>true</va_supported>
+        <variable_set/>
+        <view/>
+    </catalog_script_client>
+    <sys_es_latest_script action="DELETE">
+        <id>12b78e5983697690cf245878beaad369</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 13:41:33</sys_created_on>
+        <sys_id>6ae7865983697690cf245878beaad326</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 13:41:33</sys_updated_on>
+        <table>catalog_script_client</table>
+        <use_es_latest>false</use_es_latest>
+    </sys_es_latest_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</application>
+        <file_path/>
+        <instance_id>0290648beb415a505a2dfceacad0cdeb</instance_id>
+        <instance_name>xanadu02uraguchi</instance_name>
+        <name>catalog_script_client_12b78e5983697690cf245878beaad369</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="catalog_script_client"&gt;&lt;catalog_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_catalog&gt;true&lt;/applies_catalog&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;applies_req_item&gt;false&lt;/applies_req_item&gt;&lt;applies_sc_task&gt;false&lt;/applies_sc_task&gt;&lt;applies_target_record&gt;false&lt;/applies_target_record&gt;&lt;applies_to&gt;item&lt;/applies_to&gt;&lt;cat_item display_value="経費申請アプリ"&gt;56318d5583ed3690cf245878beaad3a8&lt;/cat_item&gt;&lt;cat_variable/&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Auto Calc Total Expense&lt;/name&gt;&lt;order/&gt;&lt;published_ref/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    // 画面ロード時は処理をスキップ
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // ★★★ ターゲットとなる合計金額変数の内部名に置き換えてください ★★★
+    var targetTotalVar = 'u_total_expense'; 
+
+    var totalExpense = 0;
+    
+    try {
+        // newValue にはMRVSのJSON文字列が入っている
+        var mrvsData = JSON.parse(newValue);
+        
+        // JSON配列をループ処理
+        for (var i = 0; i &lt; mrvsData.length; i++) {
+            var row = mrvsData[i];
+            
+            // MRVS変数の内部名 'u_unit_price' の値を取得
+            var priceString = row['u_unit_price'];
+            
+            // 数値に変換し、合計に加算
+            // parseIntではなくparseFloatを使用し、数値として無効な場合は0とする
+            var price = parseFloat(priceString) || 0; 
+            totalExpense += price;
+        }
+
+        // 合計金額変数の更新
+        // g_form.setValue() で合計金額をターゲット変数に設定
+        g_form.setValue(targetTotalVar, totalExpense.toFixed(2)); // 小数点以下2桁に固定して設定
+
+    } catch (e) {
+        // JSONパースエラーまたはその他のエラーが発生した場合
+        console.error("MRVS合計金額計算エラー: " + e.message);
+        // 合計をクリアする (エラー発生時)
+        g_form.setValue(targetTotalVar, 0);
+    }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;catalog_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-30 13:42:07&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;12b78e5983697690cf245878beaad369&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;Auto Calc Total Expense&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01"&gt;0fcc701d83ad3690cf245878beaad3dd&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="経費申請アプリ"&gt;0fcc701d83ad3690cf245878beaad3dd&lt;/sys_scope&gt;&lt;sys_update_name&gt;catalog_script_client_12b78e5983697690cf245878beaad369&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-30 13:42:45&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;va_supported&gt;true&lt;/va_supported&gt;&lt;variable_set/&gt;&lt;view/&gt;&lt;/catalog_script_client&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;12b78e5983697690cf245878beaad369&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-30 13:41:33&lt;/sys_created_on&gt;&lt;sys_id&gt;6ae7865983697690cf245878beaad326&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-30 13:41:33&lt;/sys_updated_on&gt;&lt;table&gt;catalog_script_client&lt;/table&gt;&lt;use_es_latest&gt;false&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1689219698</payload_hash>
+        <record_name>Auto Calc Total Expense</record_name>
+        <reverted_from/>
+        <source>17ccb01d83ad3690cf245878beaad360</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 13:42:45</sys_created_on>
+        <sys_id>d838021d83697690cf245878beaad35e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ad50069c40000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 13:42:45</sys_updated_on>
+        <type>Catalog Client Scripts</type>
+        <update_guid>1038021d1c697690fdef7cccff40c65e</update_guid>
+        <update_guid_history>1038021d1c697690fdef7cccff40c65e:1689219698,fe288ed90369769006fdd382bae37da8:-416151939,c7088e593c697690638bd4565c950e78:506337339</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Auto Calc Total Expense">fa435ad183e97690cf245878beaad3dd</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 14:31:15</sys_created_on>
+        <sys_db_object display_value="" name="catalog_script_client">catalog_script_client</sys_db_object>
+        <sys_id>1855db27b79d479da46dda32f2771ee9</sys_id>
+        <sys_metadata>12b78e5983697690cf245878beaad369</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Auto Calc Total Expense</sys_name>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_scope_delete display_value="">081e5487266d4b00a3e25e0b91b39000</sys_scope_delete>
+        <sys_update_name>catalog_script_client_12b78e5983697690cf245878beaad369</sys_update_name>
+        <sys_update_version display_value="catalog_script_client_12b78e5983697690cf245878beaad369">d838021d83697690cf245878beaad35e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 14:31:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

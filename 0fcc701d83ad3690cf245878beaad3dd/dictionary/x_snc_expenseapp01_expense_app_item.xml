@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f77d3c5d83ad3690cf245878beaad39d" label="Expense App Item" max_length="40" name="x_snc_expenseapp01_expense_app_item" text_index="true" type="collection">
+        <element label="支払日" max_length="40" name="u_payment_date" type="glide_date"/>
+        <element label="金額" max_length="40" name="u_unit_price" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="ParentId" max_length="32" name="u_parentid" reference="x_snc_expenseapp01_expense_app_01_txn" type="reference"/>
+        <element label="品名" max_length="40" name="u_item_name" type="string"/>
+        <index name="index">
+            <element name="u_parentid"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="経費申請アプリ">56318d5583ed3690cf245878beaad3a8</sc_cat_item>
+        <sc_category display_value="部門サービス">95fc11615f1211001c9b2572f2b477c6</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 08:33:53</sys_created_on>
+        <sys_id>b7710d9583ed3690cf245878beaad322</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>部門サービス.経費申請アプリ</sys_name>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>sc_cat_item_category_b7710d9583ed3690cf245878beaad322</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 08:33:53</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</application>
+        <file_path/>
+        <instance_id>0290648beb415a505a2dfceacad0cdeb</instance_id>
+        <instance_name>xanadu02uraguchi</instance_name>
+        <name>sc_cat_item_category_b7710d9583ed3690cf245878beaad322</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="経費申請アプリ">56318d5583ed3690cf245878beaad3a8</sc_cat_item><sc_category display_value="部門サービス">95fc11615f1211001c9b2572f2b477c6</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-30 08:33:53</sys_created_on><sys_id>b7710d9583ed3690cf245878beaad322</sys_id><sys_mod_count>0</sys_mod_count><sys_name>部門サービス.経費申請アプリ</sys_name><sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package><sys_policy/><sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope><sys_update_name>sc_cat_item_category_b7710d9583ed3690cf245878beaad322</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-30 08:33:53</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>1575675481</payload_hash>
+        <record_name>部門サービス.経費申請アプリ</record_name>
+        <reverted_from/>
+        <source>17ccb01d83ad3690cf245878beaad360</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 08:33:53</sys_created_on>
+        <sys_id>7f710d9583ed3690cf245878beaad327</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ad3e5a3440000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 08:33:53</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>7f710d9595ed3690684ae55a9c46a326</update_guid>
+        <update_guid_history>7f710d9595ed3690684ae55a9c46a326:1575675481</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="部門サービス.経費申請アプリ">9c024dd583ed3690cf245878beaad3ee</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 08:36:06</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>ba86dd702c9c42c8a8ad305f7e814990</sys_id>
+        <sys_metadata>b7710d9583ed3690cf245878beaad322</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>部門サービス.経費申請アプリ</sys_name>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_scope_delete display_value="">081e5487266d4b00a3e25e0b91b39000</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_b7710d9583ed3690cf245878beaad322</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_b7710d9583ed3690cf245878beaad322">7f710d9583ed3690cf245878beaad327</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 08:36:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

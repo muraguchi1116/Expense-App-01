@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="c94df05d83ad3690cf245878beaad358" extends="task" label="Expense App 01 Txn" max_length="40" name="x_snc_expenseapp01_expense_app_01_txn" text_index="true" type="collection">
+        <element label="経費総額" max_length="40" name="u_total_expense" type="string"/>
+    </element>
+</database>
