@@ -1,0 +1,922 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=524000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>26000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>02_approval_flow</internal_name>
+        <label_cache>[{"name":"54b90d9e-cfef-438d-8085-553bd5820ac9.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"fb307d29-5864-4de2-b92f-0b646c430b6d":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Expense App 01 Txn Record","reference":"x_snc_expenseapp01_expense_app_01_txn","reference_display":"Expense App 01 Txn","type":"reference","base_type":"reference","usedInstances":{"54b90d9e-cfef-438d-8085-553bd5820ac9":["record"],"cf24d142-1556-4661-823c-ccf42ce45b45":["record"],"1b48a72a-812b-407d-a510-b96a2309eed4":["record"]},"attributes":{}},{"name":"Created_1.current.opened_by.manager.manager","label":"Trigger - Record Created➛Expense App 01 Txn Record➛Opened by➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"54b90d9e-cfef-438d-8085-553bd5820ac9":["approval_conditions"]}},{"name":"{{static.6816f79cc0a8016401c5a33be04be441}}","label":"Administrator System","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"54b90d9e-cfef-438d-8085-553bd5820ac9":["approval_conditions"]}}]</label_cache>
+        <master_snapshot>6413222183a13a90cf245878beaad3c3</master_snapshot>
+        <master_snapshot_digest/>
+        <name>02 Approval Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>dd429ae5836df690cf245878beaad36a</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:09:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2c11e22183613a90cf245878beaad3eb</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>02 Approval Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>sys_hub_flow_2c11e22183613a90cf245878beaad3eb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=2c11e22183613a90cf245878beaad3eb"/>
+    <sys_variable_value action="delete_multiple" query="document_key=2c11e22183613a90cf245878beaad3eb"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_expenseapp01_expense_app_01_txn">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 09:05:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dd429ae5836df690cf245878beaad36a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 09:05:16</sys_updated_on>
+        <table>x_snc_expenseapp01_expense_app_01_txn</table>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>2c11e22183613a90cf245878beaad3eb</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_id>7013622183a13a90cf245878beaad34d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <trigger display_value="">dd429ae5836df690cf245878beaad36a</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=2c11e22183613a90cf245878beaad3eb^sys_idNOT IN7013622183a13a90cf245878beaad34d"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=2c11e22183613a90cf245878beaad3eb"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=2c11e22183613a90cf245878beaad3eb^sys_idNOT INe811e22183613a90cf245878beaad3ec"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>2c11e22183613a90cf245878beaad3eb</id>
+        <name>02 Approval Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:09:56</sys_created_on>
+        <sys_id>e811e22183613a90cf245878beaad3ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:09:56</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=e811e22183613a90cf245878beaad3ec"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=2c11e22183613a90cf245878beaad3eb^sys_idNOT IN7a02e6e583613a90cf245878beaad3e1,b202e6e583613a90cf245878beaad3dd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</model>
+        <model_id>2c11e22183613a90cf245878beaad3eb</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2c11e22183613a90cf245878beaad3eb</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:14:11</sys_created_on>
+        <sys_id>7a02e6e583613a90cf245878beaad3e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:14:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7a02e6e583613a90cf245878beaad3e1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</model>
+        <model_id>2c11e22183613a90cf245878beaad3eb</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2c11e22183613a90cf245878beaad3eb</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:14:10</sys_created_on>
+        <sys_id>b202e6e583613a90cf245878beaad3dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:14:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b202e6e583613a90cf245878beaad3dd"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=2c11e22183613a90cf245878beaad3eb"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2c11e22183613a90cf245878beaad3eb"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=2c11e22183613a90cf245878beaad3eb^sys_idNOT INfe022ae583613a90cf245878beaad31d"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</flow>
+        <name>Created</name>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:14:11</sys_created_on>
+        <sys_id>fe022ae583613a90cf245878beaad31d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:34</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY2W7jNhT9FUFPLeACWuw4zlsm8aABphPU8bQPQUagpEubKE2pEqXEHeTfe6nFlrU43jJJXgxwEe/h4bnnkr7/oXPiAtcv9ClxOeg9nQkJkSB8ugwBu6XqdgRZqLEFET6RQbTUL2SUQE8PIh8i/cLs6SnhCdwt4xsfP8Kp2RfF53oxjO0nJxaeA08hiBhIGBpm2XCw5WBTPgmc77M45GT5V/HZOJ+jXYahZpjaNJvjzRn3IxD6xf1DTw9JhCGlgvOjNsQUJo96ZGSB4dmmbVmGYZ33TffMdk3LtwkYBi5Yp6K2B9nCyJoAeJIgfMBQlPAYWsiKgPi3gi9XM+bIdc7WgjzF7D9c/dxQ8yggdg/ysVXTKUjJu715wDy4DSULRN6T48wHA54sxNccv6ITKEm4LOnEngQZ9yFUkBWIAhG9mwePkzLgZyay3RWDPPAIX7WIlBFzEwmxIpwyjtQ7OTdxkEQZ+sn46nZy7fx9Ob36fTxxJuO76eTmajq+1p+zfTn/JmrFHGGBxcm387zSwGcGXB2gSBYuounpsRexUF56kqVQwHnurYV8FQifZaw0xOyVQ/GmmIstlYdpGJ169iqLl5r+Pv6zqdi8cz+Jnp0R4gPpkKhLKxKtbrIFmmzZb3V328Ra9Oyi1r5hvJFe84w6WK6LwAd+vV5Ox8HZDAXMRJhIxdYjETJ2ZOAQ33cqPKqpiOkl/eZ7e35RrFEi8ANndR5NyWa0rfj7wmKEe48JV3KTLYnj9Eux5CQRWoAHhz+al0RIjdRKC6M3CzIrGKV3wMGTFRHQb3G19QeLYyZmFdSroBkHjZircCgmrdxSHjs+MvjDgfna5Det8VbL272T1jQpdYFaxlClrGnYLjWNoTEg1LcNw7MqSdsE04lS1k7/VZJ3v9SNM93xHVRWp7gAb1SFv5Ni0k25lSQoNRQOcXUaaOaJoFkKWs3p7L2sbiXLvPt6U53btnbiik78lOAX/q6Ot6PZUR48osseYHQu8f6ZRUEi/LrzqDU1JrT1DO2Xgr9fT2h6NIhgO4DNGW9kd2uGS40SsTyB0dnUdEfQBwP9zUZrcwejkesRi9Lh2RAss2Z0axit2D6Ewb0grLRNmV1m16qRtE1ae9jcEQAblrc3wOPNrhBmq9XlYx/D1B7nIByEGjlc2VbD22ac+VCOHZzYjSjpOpWPTW56PvIG5nDoDfHZgclN++ASs28NyGh4Zp8PasndgLINpmwh4ac8RuJlnAHpSPxv+dD7eki/pkJjkFIVmf1rr8DbafYNyYNU6p86Fi3zjyDSvgbit5v1PO0OsKxlL9JTFeFdUKiD1V4XhhvIeeMWgKE/Yf9GaHV77GDlLd9ENT2km9s6+k0E/fPBiNrtbkJHbW6yBtMN891fGnZMhrQzrdpuD7tqO21Nkc5yf4BaazKp3gO2XFRORYp5clKs1yPFPvpyVOZi50PwELAfqFplV4hjSpaKCU5Aqz59HWg4oGEQjVGt+NcP3/XuUpNzQEo53oIxoKaiH2vQ1YLRhLJS8M8Fkt+rG4ULu7XirvSmNal26qd9woI/JIOB3XHLHdWfsG2AXsD77ivU3gmQtuXT1jK137r1NVsLVUWdm4rYsQSddNftdei4XbdWopd2fXyN2fYAb0HxTqvHw/+IB3aCxx4AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=2c11e22183613a90cf245878beaad3eb^sys_idNOT IN03036eed83613a90cf245878beaad380,cf036eed83613a90cf245878beaad37d,fe022ae583613a90cf245878beaad31f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>状況を”スキップしてクローズ”で更新</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</flow>
+        <generation_source>flowRecommendation</generation_source>
+        <order>5</order>
+        <parent_ui_id>87be7865-ffa0-485e-9a6f-478b75cd7008</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:34</sys_created_on>
+        <sys_id>03036eed83613a90cf245878beaad380</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 12:06:03</sys_updated_on>
+        <ui_id>1b48a72a-812b-407d-a510-b96a2309eed4</ui_id>
+        <values>H4sIAAAAAAAA/+VVXWvbMBT9K0HPxthxmq+3kiww6FpoS166YmTpOhHIsifJabKQ/75rW3FM0mUU+lLmt/slnXN9DnrZE8HJlEDE+6OAMRaxYdQPgv54ECbDKAn7PKIwGROPKJoBdmpgueYYb6gsq8R+P9NALfA49FmpNSh7OGCdC1NIulu6NsywtZAc62T68uqRgmo80YIm0/1ZqYY0AB6Ek3DIojC6hAQhHihpAhJbH4+YzjHaXVHFPGdlhrhicUzeucm5q/S+z7GCQxWcMPAIbC0oDggkpdKARzKqOLW53pGp1SUmkDR/UHLXdqyFsg3RjG6N+I03D4KqLwVkxtwS2jB2C2rS6Zxa+oQnM1vqdl+5YGCanXBIaSntrJtrGh4KK3LVjFiayON0LstM3TcbIe0Bnf9RGgQBRcWzQt7QSp/W+dvjEeRCqHoljqLMGZVtRK3VIiltBWdPQEK944wWhVCruND5RtTDCCXzVxIDP5X5G95pxEr5lFW4fdwq9ReYn9fpJdWiIvEDj8Hhg0fMzswkNeZEBXcY/yorJA0xRyGut1CvIK6VUA0zLQp7i1dtwAE/eE70YYqiZ+O/iD6ZnATVOfMk/G1sFIthi7cbQLRBeAxijGIM7VZdGuFb09O7LYpeEPae656PWSO5uWYNNulY47kWxPtEnDsucnfd2d59U3DeuPk0b4y/kjccjS9vjn9ZAkbX3oFxclJS7QLTsYOx+Aj8LIMg4qNL1Z9VP6b3oH/1KYCO3hcCJDfvwDyKHTKEZSFuYJ8J3hV7S1dsH4RPU304DOrvC2n/v3kXXv8AjtviqA4JAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=03036eed83613a90cf245878beaad380"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>状況を”対応中”で更新</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>fb307d29-5864-4de2-b92f-0b646c430b6d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:34</sys_created_on>
+        <sys_id>cf036eed83613a90cf245878beaad37d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 12:06:03</sys_updated_on>
+        <ui_id>cf24d142-1556-4661-823c-ccf42ce45b45</ui_id>
+        <values>H4sIAAAAAAAA/+VVTW/iMBT8K5HPUZQQilpuFSzSSt1Waisu3Spy7AdYcpys7VBYxH/fl8QJEVQtlXpBy+192TMvM/hlRwQnYzIEHkY30YjFURwPwnBwPYzSUZxGAx5TgIj4RNEMsFMDyzXHeE1lWSV2u4kGaoEnUcBKrUHZ/R7rXJhC0u3ctWGGrYTkWCfjl1efFFTjiRY0Ge+OSudCkjQFia2PLaZjjHZbVDHPWZkhrkS0yTs3OXUV7+cUKzhUwYlCn8DGguKAQBZUGvBJRhWnNtdbMra6xASS5g9KbruOlVC2IZrRjRF/8eZhWPUtAJkxt4QuTNyCmvRiSi19wpOZLXW3r1wwMM1OOCxoKe2kn2saHgorctWMWJrKdjqXZabum42Q7oDe9ygNgoCi4lkhb2gtnlb522MLciZUvRJHUeaMyi6i1mqRlraCsyMgod5xRotCqGVS6Hwt6mGEkgVLiUGwkPkb3mnEUgWUVbgD3CoNZpif1uk51aIi8QuPweG9T8zWTCQ15kAFd5j8KSskDTFHIam3UK8gqZVQDTMtCnuLV63BAd/7TvTp1UcKYzcHQfXOPAh/kxjFEtjg7QYQbRi1QYJRgqHdqFMj/Gh6vNui8MLIe657vmaNM4C31niuBfE+EeeOk9xdf9a7bwrOG1ff5o3rS/KGo3Hx5vjMEuHgwz/dnpJqF5ieHYzFR+B3GYYxH5yq/qj6Nb2fgarV+0yA5OYdmK3YIUNYFpIG9pHgXdGbu2L3IHyb6qNRWP8uSPv/zbvw+g+7VK1jDgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cf036eed83613a90cf245878beaad37d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment>マネージャーへ承認を要求</comment>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:14:11</sys_created_on>
+        <sys_id>fe022ae583613a90cf245878beaad31f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 12:06:03</sys_updated_on>
+        <ui_id>54b90d9e-cfef-438d-8085-553bd5820ac9</ui_id>
+        <values>H4sIAAAAAAAA/+1YXU/bMBT9K5Wfq8whBUrfEB3Spn1IwHihKHIch3pyncx2WLsq/303tpNmLXTthjQxeKrul33u7TlxnJsl4ikaoeNhdsBOTg5wEmIcYTw8pHgYsSQ6PjqOCMWojySZMchUjOYqBfueiLJ2LJdnihHD0jgMaKkUk6aqIJ5yXQiyuPZp4KFTLlKIo9HNbR8VRMGKhik0Wq6FdoUkSMIEpF40mNYxmkVR22lOyxnginnj/OArxz7SezeGCBTVcHAfsblhMmWAIyNCsz6aEZkSk6sFGhlVggN6Tj9LsWgzplwa1+eMzDX/ARtHB3VexqAx6mfQmrGfj3NnY2LIJaxMTanaceWcMu1GkrKMlMKcdX0u4XNheC5diSGJaKpzUc7kJzcQ1C7Q+TtKDSBYUfdZI3dtZZfT/PtFA/KcSzsR36LIKRGtRYxRPClNDWeJmGB2xDNSFFzexYXK77ktBiiz4E6AEWQi/w57an4nA0Jr3AFMlQTn4B9b9zVRvG7iIywDxVUf6YU+E0TrVSsww/hbWSNxjfkWYjsFN4K6jipemFPY5Z55zFXf0z2hW7lFV1Ryy63YPo+1pDGbw56aAUYcNkYMVgymmctN9r91Ob3ToujhsHdlc/bTww6YGz1cedBrPXg1WDO2sV/FYMt6n1zAayHcrgXvWYnBsegBLQzxM9KCb+vZi+F3OsDhNk6lwxWHAAH0QESccSa6j/8msMn5TmQ/pu+AqmH6qd+jd+5hPQbXc9+aD3Hf1q9x/2BP7j9+EAwxfk70f0lHAd1KNhatOPU1L5XcooB4yrVlxqNK6GTsp4gdQDaKeO9QrgtiHfyf6CF61cP/r4fB4VaqdV4rWlbTXKa8Rqw7qnBPZqYv2FdGjT6Viy83D1wVghwggiNZBEAlcsdU81sBpKU2xHAaHA3Do+z4hFJMhjg8GuCQHpIoShgeJGwwCKvqdlN1/wDBfqreYdTtDacUTP9u9F7TbVD5oq6u2wOzWdFre/BUd55nJu2X8qZHt3ItO1lxKy1hQCCR7hV/ghzsCRpNkMwlm6D+BNVZcU0u64YMANcGrG+5rCrnKRXxC4Qdc1WdkoW2mZpOWQrctN5fPLEVg/c/xReGHWbS6G9cst7YDWVzTF53LU43F75xpl76BLvSmyvePVsPn+xsHbzK72/lBzB53F5f4OCEp98TavL2J7eMVed2EwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fe022ae583613a90cf245878beaad31f"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=2c11e22183613a90cf245878beaad3eb"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=2c11e22183613a90cf245878beaad3eb^sys_idNOT IN07036eed83613a90cf245878beaad37c,c3036eed83613a90cf245878beaad37f"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c7036eed83613a90cf245878beaad37b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:34</sys_created_on>
+        <sys_id>07036eed83613a90cf245878beaad37c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:40</sys_updated_on>
+        <ui_id>fb307d29-5864-4de2-b92f-0b646c430b6d</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27TQBT9FeS1Y43tOEq6q0CVkIBKtOoGKut6ZpyMGHvMzDhpiLIoK5BAYsMa1qzZ8zFREZ/BHT/SiKYqQl2yy5z7Ouf63Kw8VduqtuZUHRojpqV38OLc90TpMPy98koouHfgUVUyYYUq0wbwvTnI2gV+vv/x69vHzeXnzdsPm8svV1+/X316h3EmTCVheXZHGp0JyTTv5lagsbvl2jtY/RGyy4qnEjIusduJ1aKcYrlg+MoJ5OGEhjSORnFESDQehtkozsKIxcAhxry+8GEv48GTBvFv1efmIW76SUozRyskvscvLC8Zx9E5SMN9r4CSgVV6uUU0B3ZcymtgJkqL7TyXfGHEG+wdJYlLzDlqpLwNbp9pt78WpjMlKD+uHMEWsZDJroYqWRfls1aH2zzPoZa23zwitcF+vHKkHYuOUn4yU4vn/cAjUTYCu6BUFOT2BRbXkNWWG/dhuOQFNkoLqCpcTlppNRdNMXIpgqnER5BLtcChzlMBUEc8wB1BcIT4owY+Ay2ciqfYBotbmhkYQdPGf9jOapSwbtaSvq4doVZgJyVtt4EJhmpR2UOcM+cd67V/07w7vl2tkmE2IWzCBzTn+WAYj9lgTMbJIEnijCXjiACdBMgN1YFMjQXL1+uXNSExa1F0wA2f31fb+7iLCSR5EpJk/10MR/vuYs9F3H4M0R3H4D7fX94CIeT/MewegzBpa+pOWzP8n2/h3Bm/nWBa3zBOhUEipw573P/fu8ASDSDoLrRQ+pWTcI2tfwPdNHYBOQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cb036eed83613a90cf245878beaad37e</block>
+        <comment>否認された場合</comment>
+        <connected_to>fb307d29-5864-4de2-b92f-0b646c430b6d</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:34</sys_created_on>
+        <sys_id>c3036eed83613a90cf245878beaad37f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:40</sys_updated_on>
+        <ui_id>87be7865-ffa0-485e-9a6f-478b75cd7008</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=2c11e22183613a90cf245878beaad3eb"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=2c11e22183613a90cf245878beaad3eb"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_2c11e22183613a90cf245878beaad3eb^sys_idNOT IN7a02e6e583613a90cf245878beaad3e0,7e02e6e583613a90cf245878beaad3e3"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2c11e22183613a90cf245878beaad3eb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:14:11</sys_created_on>
+        <sys_id>7a02e6e583613a90cf245878beaad3e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:14:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2c11e22183613a90cf245878beaad3eb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:14:11</sys_created_on>
+        <sys_id>7e02e6e583613a90cf245878beaad3e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:14:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_2c11e22183613a90cf245878beaad3eb"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_2c11e22183613a90cf245878beaad3eb"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_2c11e22183613a90cf245878beaad3eb"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>26000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>02_approval_flow</internal_name>
+        <label_cache>[{"name":"54b90d9e-cfef-438d-8085-553bd5820ac9.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"fb307d29-5864-4de2-b92f-0b646c430b6d":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Expense App 01 Txn Record","reference":"x_snc_expenseapp01_expense_app_01_txn","reference_display":"Expense App 01 Txn","type":"reference","base_type":"reference","usedInstances":{"54b90d9e-cfef-438d-8085-553bd5820ac9":["record"],"cf24d142-1556-4661-823c-ccf42ce45b45":["record"],"1b48a72a-812b-407d-a510-b96a2309eed4":["record"]},"attributes":{}},{"name":"Created_1.current.opened_by.manager.manager","label":"Trigger - Record Created➛Expense App 01 Txn Record➛Opened by➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"54b90d9e-cfef-438d-8085-553bd5820ac9":["approval_conditions"]}},{"name":"{{static.6816f79cc0a8016401c5a33be04be441}}","label":"Administrator System","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"54b90d9e-cfef-438d-8085-553bd5820ac9":["approval_conditions"]}}]</label_cache>
+        <master>true</master>
+        <name>02 Approval Flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="02 Approval Flow">2c11e22183613a90cf245878beaad3eb</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6413222183a13a90cf245878beaad3c3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:40</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=6413222183a13a90cf245878beaad3c3"/>
+    <sys_variable_value action="delete_multiple" query="document_key=6413222183a13a90cf245878beaad3c3"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=6413222183a13a90cf245878beaad3c3"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=6413222183a13a90cf245878beaad3c3^sys_idNOT INa413222183a13a90cf245878beaad3c4"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>6413222183a13a90cf245878beaad3c3</id>
+        <name>02 Approval Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:40</sys_created_on>
+        <sys_id>a413222183a13a90cf245878beaad3c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:40</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a413222183a13a90cf245878beaad3c4"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=6413222183a13a90cf245878beaad3c3^sys_idNOT IN2013222183a13a90cf245878beaad3df,ec13222183a13a90cf245878beaad3f8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="02 Approval Flow">6413222183a13a90cf245878beaad3c3</model>
+        <model_id>6413222183a13a90cf245878beaad3c3</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_6413222183a13a90cf245878beaad3c3</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:40</sys_created_on>
+        <sys_id>2013222183a13a90cf245878beaad3df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2013222183a13a90cf245878beaad3df"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="02 Approval Flow">6413222183a13a90cf245878beaad3c3</model>
+        <model_id>6413222183a13a90cf245878beaad3c3</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_6413222183a13a90cf245878beaad3c3</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:40</sys_created_on>
+        <sys_id>ec13222183a13a90cf245878beaad3f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ec13222183a13a90cf245878beaad3f8"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=6413222183a13a90cf245878beaad3c3"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6413222183a13a90cf245878beaad3c3"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=6413222183a13a90cf245878beaad3c3^sys_idNOT INa413622183a13a90cf245878beaad316"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="02 Approval Flow">6413222183a13a90cf245878beaad3c3</flow>
+        <name>Created</name>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_id>a413622183a13a90cf245878beaad316</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY2W7jNhT9FUFPLeACWuw4zlsm8aABphPU8bQPQUagpEubKE2pEqXEHeTfe6nFlrU43jJJXgxwEe/h4bnnkr7/oXPiAtcv9ClxOeg9nQkJkSB8ugwBu6XqdgRZqLEFET6RQbTUL2SUQE8PIh8i/cLs6SnhCdwt4xsfP8Kp2RfF53oxjO0nJxaeA08hiBhIGBpm2XCw5WBTPgmc77M45GT5V/HZOJ+jXYahZpjaNJvjzRn3IxD6xf1DTw9JhCGlgvOjNsQUJo96ZGSB4dmmbVmGYZ33TffMdk3LtwkYBi5Yp6K2B9nCyJoAeJIgfMBQlPAYWsiKgPi3gi9XM+bIdc7WgjzF7D9c/dxQ8yggdg/ysVXTKUjJu715wDy4DSULRN6T48wHA54sxNccv6ITKEm4LOnEngQZ9yFUkBWIAhG9mwePkzLgZyay3RWDPPAIX7WIlBFzEwmxIpwyjtQ7OTdxkEQZ+sn46nZy7fx9Ob36fTxxJuO76eTmajq+1p+zfTn/JmrFHGGBxcm387zSwGcGXB2gSBYuounpsRexUF56kqVQwHnurYV8FQifZaw0xOyVQ/GmmIstlYdpGJ169iqLl5r+Pv6zqdi8cz+Jnp0R4gPpkKhLKxKtbrIFmmzZb3V328Ra9Oyi1r5hvJFe84w6WK6LwAd+vV5Ox8HZDAXMRJhIxdYjETJ2ZOAQ33cqPKqpiOkl/eZ7e35RrFEi8ANndR5NyWa0rfj7wmKEe48JV3KTLYnj9Eux5CQRWoAHhz+al0RIjdRKC6M3CzIrGKV3wMGTFRHQb3G19QeLYyZmFdSroBkHjZircCgmrdxSHjs+MvjDgfna5Det8VbL272T1jQpdYFaxlClrGnYLjWNoTEg1LcNw7MqSdsE04lS1k7/VZJ3v9SNM93xHVRWp7gAb1SFv5Ni0k25lSQoNRQOcXUaaOaJoFkKWs3p7L2sbiXLvPt6U53btnbiik78lOAX/q6Ot6PZUR48osseYHQu8f6ZRUEi/LrzqDU1JrT1DO2Xgr9fT2h6NIhgO4DNGW9kd2uGS40SsTyB0dnUdEfQBwP9zUZrcwejkesRi9Lh2RAss2Z0axit2D6Ewb0grLRNmV1m16qRtE1ae9jcEQAblrc3wOPNrhBmq9XlYx/D1B7nIByEGjlc2VbD22ac+VCOHZzYjSjpOpWPTW56PvIG5nDoDfHZgclN++ASs28NyGh4Zp8PasndgLINpmwh4ac8RuJlnAHpSPxv+dD7eki/pkJjkFIVmf1rr8DbafYNyYNU6p86Fi3zjyDSvgbit5v1PO0OsKxlL9JTFeFdUKiD1V4XhhvIeeMWgKE/Yf9GaHV77GDlLd9ENT2km9s6+k0E/fPBiNrtbkJHbW6yBtMN891fGnZMhrQzrdpuD7tqO21Nkc5yf4BaazKp3gO2XFRORYp5clKs1yPFPvpyVOZi50PwELAfqFplV4hjSpaKCU5Aqz59HWg4oGEQjVGt+NcP3/XuUpNzQEo53oIxoKaiH2vQ1YLRhLJS8M8Fkt+rG4ULu7XirvSmNal26qd9woI/JIOB3XHLHdWfsG2AXsD77ivU3gmQtuXT1jK137r1NVsLVUWdm4rYsQSddNftdei4XbdWopd2fXyN2fYAb0HxTqvHw/+IB3aCxx4AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=6413222183a13a90cf245878beaad3c3^sys_idNOT IN2013622183a13a90cf245878beaad315,2813622183a13a90cf245878beaad314,6813622183a13a90cf245878beaad313"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>状況を”スキップしてクローズ”で更新</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="02 Approval Flow">6413222183a13a90cf245878beaad3c3</flow>
+        <generation_source>flowRecommendation</generation_source>
+        <order>5</order>
+        <parent_ui_id>87be7865-ffa0-485e-9a6f-478b75cd7008</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_id>2013622183a13a90cf245878beaad315</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <ui_id>1b48a72a-812b-407d-a510-b96a2309eed4</ui_id>
+        <values>H4sIAAAAAAAA/+VVXWvbMBT9K0HPxthxmq+3kiww6FpoS166YmTpOhHIsifJabKQ/75rW3FM0mUU+lLmt/slnXN9DnrZE8HJlEDE+6OAMRaxYdQPgv54ECbDKAn7PKIwGROPKJoBdmpgueYYb6gsq8R+P9NALfA49FmpNSh7OGCdC1NIulu6NsywtZAc62T68uqRgmo80YIm0/1ZqYY0AB6Ek3DIojC6hAQhHihpAhJbH4+YzjHaXVHFPGdlhrhicUzeucm5q/S+z7GCQxWcMPAIbC0oDggkpdKARzKqOLW53pGp1SUmkDR/UHLXdqyFsg3RjG6N+I03D4KqLwVkxtwS2jB2C2rS6Zxa+oQnM1vqdl+5YGCanXBIaSntrJtrGh4KK3LVjFiayON0LstM3TcbIe0Bnf9RGgQBRcWzQt7QSp/W+dvjEeRCqHoljqLMGZVtRK3VIiltBWdPQEK944wWhVCruND5RtTDCCXzVxIDP5X5G95pxEr5lFW4fdwq9ReYn9fpJdWiIvEDj8Hhg0fMzswkNeZEBXcY/yorJA0xRyGut1CvIK6VUA0zLQp7i1dtwAE/eE70YYqiZ+O/iD6ZnATVOfMk/G1sFIthi7cbQLRBeAxijGIM7VZdGuFb09O7LYpeEPae656PWSO5uWYNNulY47kWxPtEnDsucnfd2d59U3DeuPk0b4y/kjccjS9vjn9ZAkbX3oFxclJS7QLTsYOx+Aj8LIMg4qNL1Z9VP6b3oH/1KYCO3hcCJDfvwDyKHTKEZSFuYJ8J3hV7S1dsH4RPU304DOrvC2n/v3kXXv8AjtviqA4JAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2013622183a13a90cf245878beaad315"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>状況を”対応中”で更新</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="02 Approval Flow">6413222183a13a90cf245878beaad3c3</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>fb307d29-5864-4de2-b92f-0b646c430b6d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_id>2813622183a13a90cf245878beaad314</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <ui_id>cf24d142-1556-4661-823c-ccf42ce45b45</ui_id>
+        <values>H4sIAAAAAAAA/+VVTW/iMBT8K5HPUZQQilpuFSzSSt1Waisu3Spy7AdYcpys7VBYxH/fl8QJEVQtlXpBy+192TMvM/hlRwQnYzIEHkY30YjFURwPwnBwPYzSUZxGAx5TgIj4RNEMsFMDyzXHeE1lWSV2u4kGaoEnUcBKrUHZ/R7rXJhC0u3ctWGGrYTkWCfjl1efFFTjiRY0Ge+OSudCkjQFia2PLaZjjHZbVDHPWZkhrkS0yTs3OXUV7+cUKzhUwYlCn8DGguKAQBZUGvBJRhWnNtdbMra6xASS5g9KbruOlVC2IZrRjRF/8eZhWPUtAJkxt4QuTNyCmvRiSi19wpOZLXW3r1wwMM1OOCxoKe2kn2saHgorctWMWJrKdjqXZabum42Q7oDe9ygNgoCi4lkhb2gtnlb522MLciZUvRJHUeaMyi6i1mqRlraCsyMgod5xRotCqGVS6Hwt6mGEkgVLiUGwkPkb3mnEUgWUVbgD3CoNZpif1uk51aIi8QuPweG9T8zWTCQ15kAFd5j8KSskDTFHIam3UK8gqZVQDTMtCnuLV63BAd/7TvTp1UcKYzcHQfXOPAh/kxjFEtjg7QYQbRi1QYJRgqHdqFMj/Gh6vNui8MLIe657vmaNM4C31niuBfE+EeeOk9xdf9a7bwrOG1ff5o3rS/KGo3Hx5vjMEuHgwz/dnpJqF5ieHYzFR+B3GYYxH5yq/qj6Nb2fgarV+0yA5OYdmK3YIUNYFpIG9pHgXdGbu2L3IHyb6qNRWP8uSPv/zbvw+g+7VK1jDgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2813622183a13a90cf245878beaad314"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment>マネージャーへ承認を要求</comment>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="02 Approval Flow">6413222183a13a90cf245878beaad3c3</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_id>6813622183a13a90cf245878beaad313</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <ui_id>54b90d9e-cfef-438d-8085-553bd5820ac9</ui_id>
+        <values>H4sIAAAAAAAA/+1YXU/bMBT9K5Wfq8whBUrfEB3Spn1IwHihKHIch3pyncx2WLsq/303tpNmLXTthjQxeKrul33u7TlxnJsl4ikaoeNhdsBOTg5wEmIcYTw8pHgYsSQ6PjqOCMWojySZMchUjOYqBfueiLJ2LJdnihHD0jgMaKkUk6aqIJ5yXQiyuPZp4KFTLlKIo9HNbR8VRMGKhik0Wq6FdoUkSMIEpF40mNYxmkVR22lOyxnginnj/OArxz7SezeGCBTVcHAfsblhMmWAIyNCsz6aEZkSk6sFGhlVggN6Tj9LsWgzplwa1+eMzDX/ARtHB3VexqAx6mfQmrGfj3NnY2LIJaxMTanaceWcMu1GkrKMlMKcdX0u4XNheC5diSGJaKpzUc7kJzcQ1C7Q+TtKDSBYUfdZI3dtZZfT/PtFA/KcSzsR36LIKRGtRYxRPClNDWeJmGB2xDNSFFzexYXK77ktBiiz4E6AEWQi/w57an4nA0Jr3AFMlQTn4B9b9zVRvG7iIywDxVUf6YU+E0TrVSsww/hbWSNxjfkWYjsFN4K6jipemFPY5Z55zFXf0z2hW7lFV1Ryy63YPo+1pDGbw56aAUYcNkYMVgymmctN9r91Ob3ToujhsHdlc/bTww6YGz1cedBrPXg1WDO2sV/FYMt6n1zAayHcrgXvWYnBsegBLQzxM9KCb+vZi+F3OsDhNk6lwxWHAAH0QESccSa6j/8msMn5TmQ/pu+AqmH6qd+jd+5hPQbXc9+aD3Hf1q9x/2BP7j9+EAwxfk70f0lHAd1KNhatOPU1L5XcooB4yrVlxqNK6GTsp4gdQDaKeO9QrgtiHfyf6CF61cP/r4fB4VaqdV4rWlbTXKa8Rqw7qnBPZqYv2FdGjT6Viy83D1wVghwggiNZBEAlcsdU81sBpKU2xHAaHA3Do+z4hFJMhjg8GuCQHpIoShgeJGwwCKvqdlN1/wDBfqreYdTtDacUTP9u9F7TbVD5oq6u2wOzWdFre/BUd55nJu2X8qZHt3ItO1lxKy1hQCCR7hV/ghzsCRpNkMwlm6D+BNVZcU0u64YMANcGrG+5rCrnKRXxC4Qdc1WdkoW2mZpOWQrctN5fPLEVg/c/xReGHWbS6G9cst7YDWVzTF53LU43F75xpl76BLvSmyvePVsPn+xsHbzK72/lBzB53F5f4OCEp98TavL2J7eMVed2EwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6813622183a13a90cf245878beaad313"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=6413222183a13a90cf245878beaad3c3"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=6413222183a13a90cf245878beaad3c3^sys_idNOT IN6813622183a13a90cf245878beaad312,e013622183a13a90cf245878beaad311"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cb036eed83613a90cf245878beaad37e</block>
+        <comment>否認された場合</comment>
+        <connected_to>fb307d29-5864-4de2-b92f-0b646c430b6d</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="02 Approval Flow">6413222183a13a90cf245878beaad3c3</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_id>6813622183a13a90cf245878beaad312</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <ui_id>87be7865-ffa0-485e-9a6f-478b75cd7008</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c7036eed83613a90cf245878beaad37b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="02 Approval Flow">6413222183a13a90cf245878beaad3c3</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_id>e013622183a13a90cf245878beaad311</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <ui_id>fb307d29-5864-4de2-b92f-0b646c430b6d</ui_id>
+        <values>H4sIAAAAAAAA/+1VTW/TQBD9K2jPjrWx4yjprUpVCalQiVa9QGWNd9fJio3XeNdJQ5RDOYEEEhfOcObMnR8TFfEzmPVHEtGgUtEjt+yb2Zn3nvcpS6JLm5fWnOtDY+Q4IwfPLz0iM4fh7yXJYCrIAWE649JKncUV4JEZqNIVfrz7/vPrh/X1p/Wb9+vrzzdfvt18fIt1Lk2uYHFxRxubSMUL0ezNocDpVhTkYPlbSXKcklJIu0PWZWHQDwNKg0Gvm/TDpBvwEASEOFBBIhS2jlrCj04qxPujErvIHW5sIbNxcz5pppy1oC64Y9WlHhFXVmRcIJ8UlBEemULGwepisUEKAfw0U1tgIjOL44hrvjLyNS4Mosg1pgIlMlEXN8e4sa+G0yOwgFRKZsuiaWUTLZkwtTlcpFAqO9rF6obT3Emtr1hIVHtbq3KaPa0dIZsB7ddCpDRIQuROqaPe6EjPJnr+rGV5LLPKlaaoNAO1OYFF75LSOj5LIpSY4qB4CnmOjsZ5oWeyuoxcpv5Y4cFPlZ7jUvcOfWCOuI/Ggn+M+FEFX0AhnYonOAYv1zQTMJLF1ZvFcWiTICuPmIUZKTBmKxLdjV+VjmItuREX1/64K6yQuT3EzTPR6Fh5tyOw8/qXy6iXDCkfig5LRdrphQPeGdBB1ImiMOHRIKDAhj6yRb2gYmPBitXqRUlpyGsUH9KttDzU2PulawhRGnVptD9dvf6+dO3J1T0jFdwRKfc9/zJRlNL/kfrnSEkT10FotFXLHzBRly4+9c6N10wapHbusMftf48rLPBxSbYLzXXx0onaYqtfR0SfyMUGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=6413222183a13a90cf245878beaad3c3"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=6413222183a13a90cf245878beaad3c3"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_6413222183a13a90cf245878beaad3c3^sys_idNOT IN2413222183a13a90cf245878beaad3fd,ac13222183a13a90cf245878beaad3e9"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6413222183a13a90cf245878beaad3c3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_id>2413222183a13a90cf245878beaad3fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6413222183a13a90cf245878beaad3c3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:40</sys_created_on>
+        <sys_id>ac13222183a13a90cf245878beaad3e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_6413222183a13a90cf245878beaad3c3"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_6413222183a13a90cf245878beaad3c3"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_6413222183a13a90cf245878beaad3c3"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>2c11e22183613a90cf245878beaad3eb</sys_id>
+        <latest_snapshot>6413222183a13a90cf245878beaad3c3</latest_snapshot>
+        <compiler_build>glide-xanadu-07-02-2024__patch10-hotfix1a-09-24-2025_10-23-2025_0714.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=2c11e22183613a90cf245878beaad3eb^sys_idNOT IN7013622183a13a90cf245878beaad35a"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"7013622183a13a90cf245878beaad35a","name":"plan","plan_signature":null}}</plan>
+        <plan_id>2c11e22183613a90cf245878beaad3eb</plan_id>
+        <snapshot>59ab7ea183e53a90cf245878beaad324</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-01 10:18:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7013622183a13a90cf245878beaad35a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 10:18:41</sys_updated_on>
+        <trigger display_value="">dd429ae5836df690cf245878beaad36a</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=2c11e22183613a90cf245878beaad3eb"/>
+</record_update>

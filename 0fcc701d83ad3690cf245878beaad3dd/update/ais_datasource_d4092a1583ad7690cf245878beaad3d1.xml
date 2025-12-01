@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource">
+    <ais_datasource action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conflict>false</conflict>
+        <embedding_model>E5FT</embedding_model>
+        <filter/>
+        <force_late_binding>false</force_late_binding>
+        <name>Expense App 01 Txn Table</name>
+        <retention_policy display_value="Two years">04f129e57792f010be280d892c5a99d9</retention_policy>
+        <source>x_snc_expenseapp01_expense_app_01_txn</source>
+        <sys_class_name>ais_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 16:06:07</sys_created_on>
+        <sys_id>d4092a1583ad7690cf245878beaad3d1</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Expense App 01 Txn Table</sys_name>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>ais_datasource_d4092a1583ad7690cf245878beaad3d1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 16:06:08</sys_updated_on>
+        <type>internal</type>
+    </ais_datasource>
+</record_update>

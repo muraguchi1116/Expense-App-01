@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function($scope, $element, spUtil, $timeout) {
+    var c = this;
+    $scope.c = c;
+    
+    // MRVS変数定義 - ]]>💡<![CDATA[ カタログアイテム上のMRVSの変数名と一致させること
+    var mrvsVarName = 'expense_variable_set'; 
+    
+    // --- ヘルパー関数 ---
+    
+    c.clearMessages = function() {
+        $timeout(function() {}, 100); 
+    };
+
+    // 3. CSV行のパース関数（引用符対応）
+    c.parseCSVLine = function(line) {
+        var result = [];
+        var current_value = ''; 
+        var inQuotes = false;
+        
+        for (var i = 0; i < line.length; i++) {
+            var char = line[i];
+            if (char === '"') {
+                inQuotes = !inQuotes;
+            } else if (char === ',' && !inQuotes) {
+                result.push(current_value.trim());
+                current_value = '';
+            } else {
+                current_value += char;
+            }
+        }
+        result.push(current_value.trim());
+        return result;
+    };
+
+    // 2. CSV解析ロジック
+    c.processCSV = function(csvData) {
+        var cleanData = csvData.replace(/\r/g, ''); 
+        var lines = cleanData.split('\n');
+        
+        if (lines.length === 0 || lines[0].trim() === '') {
+             return [];
+        }
+        
+        var headers = lines[0].split(',').map(function(h) { return h.trim(); });
+        var rows = [];
+        
+        for (var i = 1; i < lines.length; i++) {
+            if (lines[i].trim() === '') continue;
+            var values = c.parseCSVLine(lines[i]);
+            var row = {};
+            
+            for (var j = 0; j < headers.length; j++) {
+                row[headers[j]] = (values[j] || '').trim();
+            }
+            rows.push(row);
+        }
+        return rows;
+    };
+
+
+    // 1. ファイル選択処理
+    c.handleFileSelect = function(element) {
+        var file = element.files[0];
+        
+        if (!file || !file.name.toLowerCase().endsWith('.csv')) {
+            spUtil.addErrorMessage('CSVファイルを選択してください');
+            return;
+        }
+        
+        c.clearMessages();
+        spUtil.addInfoMessage('CSVファイルを読み込み中...');
+
+        var reader = new FileReader();
+        reader.onload = function(event) {
+            var csvData = event.target.result;
+            var rows = c.processCSV(csvData);
+            
+            $scope.$apply(function() {
+                c.applyToMRVS(rows);
+            });
+        };
+        reader.readAsText(file);
+    };
+
+    // 4. MRVSへのデータ送信（純粋なデータ投入のみ）
+    c.applyToMRVS = function(rows) {
+        if (rows.length === 0) {
+            spUtil.addErrorMessage('データが見つかりませんでした');
+            return;
+        }
+        
+        var mrvsData = [];
+        for (var i = 0; i < rows.length; i++) {
+            var row = rows[i];
+            
+            // ]]>💡<![CDATA[ MRVS変数マッピング（これは変更しません）
+            var rowData = {
+                'u_payment_date': row['支払日'] || '',
+                'u_item_name': row['品名'] || '', 
+                'u_unit_price': row['費用'] || '',
+            };
+            mrvsData.push(rowData);
+        }
+
+        var jsonDataString = JSON.stringify(mrvsData);
+        var dataCount = mrvsData.length;
+
+        // グローバルなClient Script関数を直接呼び出す (MRVSへのデータ投入)
+        if (typeof window.setMRVSDataFromWidget === 'function') {
+            window.setMRVSDataFromWidget(mrvsVarName, jsonDataString, dataCount);
+            
+            //spUtil.addInfoMessage(dataCount + '件のデータがMRVSに設定されました。');
+            
+        } else {
+            spUtil.addErrorMessage('Client Scriptのデータ設定関数が見つかりません。OnLoad Client Script (' + mrvsVarName + '用) とキャッシュを確認してください。');
+        }
+    };
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id/>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>csv_to_mrvs_button</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  /* populate the 'data' object */
+  /* e.g., data.table = $sp.getValue('table'); */
+
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 12:39:32</sys_created_on>
+        <sys_id>8b79319583e57690cf245878beaad34d</sys_id>
+        <sys_mod_count>22</sys_mod_count>
+        <sys_name>csv_to_mrvs_button</sys_name>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>sp_widget_8b79319583e57690cf245878beaad34d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-01 12:20:37</sys_updated_on>
+        <template><![CDATA[<div class="panel-body">
+    
+    <label class="btn btn-primary">
+        <i class="fa fa-upload"></i> CSVファイル取り込み
+        
+        <input type="file" 
+               onchange="angular.element(this).scope().c.handleFileSelect(this)" 
+               style="display: none;" 
+               accept=".csv">
+    </label>
+    
+    <p class="text-muted" style="margin-top: 5px; font-size: 0.9em;">
+        CSVファイルをアップロードすると、MRVSにデータが反映されます。（ヘッダー: 支払日, 品名, 費用）
+    </p>
+    
+</div>]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>8b79319583e57690cf245878beaad34d</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 12:39:23</sys_created_on>
+        <sys_id>44b9391583e57690cf245878beaad3f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 12:39:23</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="item_option_new_set">
+    <item_option_new_set action="INSERT_OR_UPDATE">
+        <create_roles/>
+        <description/>
+        <display_title>false</display_title>
+        <internal_name>expense_variable_set</internal_name>
+        <layout>normal</layout>
+        <name/>
+        <order>200</order>
+        <read_roles/>
+        <set_attributes/>
+        <sys_class_name>item_option_new_set</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 12:05:54</sys_created_on>
+        <sys_id>4be1fd1583a57690cf245878beaad35e</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Expense Variable Set</sys_name>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>item_option_new_set_4be1fd1583a57690cf245878beaad35e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 15:49:30</sys_updated_on>
+        <title>Expense Variable Set</title>
+        <type>one_to_many</type>
+        <version>6</version>
+        <write_roles/>
+    </item_option_new_set>
+</record_update>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_field_attribute">
+    <ais_datasource_field_attribute action="INSERT_OR_UPDATE">
+        <attribute display_value="map_to">f734a634c7320010d1cfd9795cc26094</attribute>
+        <datasource display_value="Expense App 01 Txn Table">d4092a1583ad7690cf245878beaad3d1</datasource>
+        <field>sys_updated_on</field>
+        <source>x_snc_expenseapp01_expense_app_01_txn</source>
+        <sys_class_name>ais_datasource_field_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 16:06:07</sys_created_on>
+        <sys_id>24096a1583ad7690cf245878beaad338</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_expenseapp01_expense_app_01_txn.sys_updated_on</sys_name>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>ais_datasource_field_attribute_24096a1583ad7690cf245878beaad338</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 16:06:07</sys_updated_on>
+        <value>sort_by_date</value>
+    </ais_datasource_field_attribute>
+</record_update>

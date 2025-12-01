@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_event">
+    <sys_ux_event action="INSERT_OR_UPDATE">
+        <description/>
+        <event_name>NAV_ITEM_SELECTED_RELAY_87f8a615f8ad7690ce019f003f85e60b</event_name>
+        <explicit_api_name/>
+        <interfaces/>
+        <label>Link to destination Relay (New Home default)</label>
+        <props>[
+    {
+        "name": "route",
+        "fieldType": "string",
+        "interfaceApiName": "global.route",
+        "label": "Route type"
+    },
+    {
+        "name": "fields",
+        "fieldType": "json",
+        "interfaceApiName": "global.route",
+        "label": "Route fields"
+    },
+    {
+        "name": "params",
+        "fieldType": "json",
+        "interfaceApiName": "global.route",
+        "label": "Optionals parameters"
+    },
+    {
+        "name": "redirect",
+        "fieldType": "boolean",
+        "interfaceApiName": null,
+        "label": "Remove previous URL from browser history"
+    },
+    {
+        "name": "passiveNavigation",
+        "fieldType": "boolean",
+        "interfaceApiName": null,
+        "label": "Load in background (advanced)"
+    },
+    {
+        "name": "title",
+        "fieldType": "string",
+        "interfaceApiName": null,
+        "label": "Title (advanced)"
+    },
+    {
+        "name": "multiInstField",
+        "fieldType": "string",
+        "interfaceApiName": null,
+        "label": "Multi-instance field (advanced)"
+    },
+    {
+        "name": "targetRoute",
+        "fieldType": "string",
+        "interfaceApiName": null,
+        "label": "Sub-navigation route (advanced)"
+    },
+    {
+        "name": "external",
+        "fieldType": "json",
+        "interfaceApiName": "global.route",
+        "label": "External URL object"
+    }
+]</props>
+        <required_translations>[ {
+  "message" : "External URL object",
+  "comment" : ""
+}, {
+  "message" : "Load in background (advanced)",
+  "comment" : ""
+}, {
+  "message" : "Multi-instance field (advanced)",
+  "comment" : ""
+}, {
+  "message" : "Optionals parameters",
+  "comment" : ""
+}, {
+  "message" : "Remove previous URL from browser history",
+  "comment" : ""
+}, {
+  "message" : "Route fields",
+  "comment" : ""
+}, {
+  "message" : "Route type",
+  "comment" : ""
+}, {
+  "message" : "Sub-navigation route (advanced)",
+  "comment" : ""
+}, {
+  "message" : "Title (advanced)",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <sys_class_name>sys_ux_event</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 16:06:03</sys_created_on>
+        <sys_id>c3f8a615f6ad7690525ca9344f55900b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Link to destination Relay (New Home default)</sys_name>
+        <sys_package display_value="経費申請アプリ" source="x_snc_expenseapp01">0fcc701d83ad3690cf245878beaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="経費申請アプリ">0fcc701d83ad3690cf245878beaad3dd</sys_scope>
+        <sys_update_name>sys_ux_event_c3f8a615f6ad7690525ca9344f55900b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 16:06:03</sys_updated_on>
+    </sys_ux_event>
+    <sys_translated_text action="delete_multiple" query="documentkey=c3f8a615f6ad7690525ca9344f55900b"/>
+</record_update>
